@@ -36139,5 +36139,126 @@
    }
   },
   "status": "complete"
+ },
+ {
+  "event_id": "CIEN-2026-12-10",
+  "consensus": null,
+  "ticker": "CIEN",
+  "company_symbol": "CIENUSDT",
+  "sector_group": "hardware",
+  "cik": 936395,
+  "accession": "0001628280-26-078279",
+  "release_utc": "2026-12-10T12:13:41Z",
+  "release_ms": 1796904821000,
+  "release_session": "pre_market",
+  "source": {
+   "press_release_url": "https://www.sec.gov/Archives/edgar/data/936395/000162828026078279/ex9912026q4earningspressre.htm",
+   "filing_index_url": "https://www.sec.gov/Archives/edgar/data/936395/000162828026078279/",
+   "sha256": "203d3aa1f21c354c0320a3febaf8e966e8b80e9b1172f64dada641bc4efe8896",
+   "cache_file": "data/cache/ab1aa90566cd1f1fd7f0dfd8.bin"
+  },
+  "prior_source": {
+   "press_release_url": "https://www.sec.gov/Archives/edgar/data/936395/000162828026060245/ex9912026q3earningspressre.htm",
+   "filing_index_url": "https://www.sec.gov/Archives/edgar/data/936395/000162828026060245/",
+   "accession": "0001628280-26-060245",
+   "cache_file": "data/cache/e1d74c74410ec22ace59012a.bin"
+  },
+  "earnings": {
+   "revenue_actual": {
+    "value": 1800.0,
+    "unit": "USD_millions",
+    "snippet": "quarter 2026 revenue was $1.80 billion",
+    "pattern": "(?:Q\\d Revenue : |quarter \\d{4} revenue was )\\$(\\d+(?:\\.\\d+)?) billion",
+    "flags": 0,
+    "source_url": "https://www.sec.gov/Archives/edgar/data/936395/000162828026078279/ex9912026q4earningspressre.htm",
+    "source_sha256": "203d3aa1f21c354c0320a3febaf8e966e8b80e9b1172f64dada641bc4efe8896",
+    "extractor": "regex-v1:CIEN:revenue_actual",
+    "verified": true
+   },
+   "revenue_guidance_prior": {
+    "value": 1750.0,
+    "unit": "USD_millions",
+    "snippet": "revenue guidance for fiscal fourth quarter 2026 of $1.75 billion plus or minus $50 million",
+    "pattern": "revenue guidance (?:for fiscal \\w+ quarter \\d{4} )?of \\$(\\d+(?:\\.\\d+)?) billion plus or minus \\$(\\d+) million",
+    "flags": 0,
+    "source_url": "https://www.sec.gov/Archives/edgar/data/936395/000162828026060245/ex9912026q3earningspressre.htm",
+    "source_sha256": "a637b507bb85c34a9b6b74f507335df476ec8fd013d0a65634844a71844c3799",
+    "extractor": "regex-v1:CIEN:revenue_guidance",
+    "low": 1700.0,
+    "high": 1800.0,
+    "verified": true
+   },
+   "revenue_guidance_next": null,
+   "revenue_prior_actual": {
+    "value": 1670.0,
+    "unit": "USD_millions",
+    "snippet": "quarter 2026 revenue was $1.67 billion",
+    "pattern": "(?:Q\\d Revenue : |quarter \\d{4} revenue was )\\$(\\d+(?:\\.\\d+)?) billion",
+    "flags": 0,
+    "source_url": "https://www.sec.gov/Archives/edgar/data/936395/000162828026060245/ex9912026q3earningspressre.htm",
+    "source_sha256": "a637b507bb85c34a9b6b74f507335df476ec8fd013d0a65634844a71844c3799",
+    "extractor": "regex-v1:CIEN:revenue_actual",
+    "verified": true
+   },
+   "eps_diluted": null,
+   "gross_margin": null
+  },
+  "commentary": {
+   "text": "Q4 capped an exceptional 2026 for Ciena. Never before has the network played such a critical role in realizing the full potential of AI,",
+   "speaker": "Gary Smith, president and CEO, Ciena",
+   "snippet": "\"Q4 capped an exceptional 2026 for Ciena. Never before has the network played such a critical role in realizing the full potential of AI,\" said Gary Smith, president and CEO, Ciena",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/936395/000162828026078279/ex9912026q4earningspressre.htm",
+   "source_sha256": "203d3aa1f21c354c0320a3febaf8e966e8b80e9b1172f64dada641bc4efe8896"
+  },
+  "surprise": null,
+  "validation": {
+   "checks": [
+    {
+     "field": "revenue_actual",
+     "ok": true,
+     "detail": "ok"
+    },
+    {
+     "field": "revenue_guidance_prior",
+     "ok": true,
+     "detail": "ok"
+    },
+    {
+     "field": "revenue_guidance_next",
+     "ok": false,
+     "detail": "not found in source"
+    },
+    {
+     "field": "revenue_prior_actual",
+     "ok": true,
+     "detail": "ok"
+    },
+    {
+     "field": "eps_diluted",
+     "ok": false,
+     "detail": "not found in source"
+    },
+    {
+     "field": "gross_margin",
+     "ok": false,
+     "detail": "not found in source"
+    }
+   ],
+   "missing_required": [
+    "revenue_guidance_next"
+   ],
+   "all_required_verified": false,
+   "required_fields": [
+    "revenue_actual",
+    "revenue_guidance_prior",
+    "revenue_guidance_next",
+    "revenue_prior_actual"
+   ],
+   "optional_fields": {
+    "eps_diluted": "not_reported",
+    "gross_margin": "not_reported"
+   }
+  },
+  "status": "data_incomplete"
  }
 ]
