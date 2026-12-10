@@ -1,13 +1,13 @@
 {
  "project": "residual",
- "commit": "c0976771ad549699c18f174671e688f0c12487cf",
- "generated_at": "2026-12-10T14:08:58+00:00",
+ "commit": "5d9a207971face0b2641e37c385c75ee23fe8192",
+ "generated_at": "2026-12-10T21:14:12+00:00",
  "model_version": "residual-factor-v1",
  "extractor_version": "regex-v1",
  "sha256": {
-  "data/results.json": "a9431f36b6a93f430ddd6ba8f99f0c10268016a79bbfcd5394c86f75e64d46f6",
-  "data/events.json": "2ace7e15766ba321f3dcd7d889699def05b4b159532252b7acc772d294cb23da",
+  "data/results.json": "17e64cba4be35cd4ecd2adaf32b11b1fe34e839e348e1f02307d3a2085c077aa",
+  "data/events.json": "c7222fc2059ffe8fb29ab3466344688991daadeb3da8e2579eca92984cfa6ab1",
   "data/ledger.csv": "6a5449abd0f6f3ee239c59554120a3b101d6b97ad5a856b6f00f0c29d5bbe3fd",
-  "web/data.json": "0aa4d00e9889517064a4372c99f55ccd4c8966ddd6bbf98a20026e968f751367"
+  "web/data.json": "45f4844e944d6f347c2c9035d2fb785d38193619c0e614f7ce4e4c5e0097db99"
  }
 }
