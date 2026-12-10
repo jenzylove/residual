@@ -36260,5 +36260,128 @@
    }
   },
   "status": "data_incomplete"
+ },
+ {
+  "event_id": "PL-2026-12-10",
+  "consensus": null,
+  "ticker": "PL",
+  "company_symbol": "PLUSDT",
+  "sector_group": "software",
+  "cik": 1836833,
+  "accession": "0001193125-26-493171",
+  "release_utc": "2026-12-10T21:05:17Z",
+  "release_ms": 1796936717000,
+  "release_session": "after_market",
+  "source": {
+   "press_release_url": "https://www.sec.gov/Archives/edgar/data/1836833/000119312526493171/pl-ex99_1.htm",
+   "filing_index_url": "https://www.sec.gov/Archives/edgar/data/1836833/000119312526493171/",
+   "sha256": null,
+   "cache_file": "data/cache/cf9b19b5bf02c93d72a47140.bin"
+  },
+  "prior_source": {
+   "press_release_url": "https://www.sec.gov/Archives/edgar/data/1836833/000119312526381874/pl-ex99_1.htm",
+   "filing_index_url": "https://www.sec.gov/Archives/edgar/data/1836833/000119312526381874/",
+   "accession": "0001193125-26-381874",
+   "cache_file": "data/cache/c4ef565d52c1dcc2c331c574.bin"
+  },
+  "earnings": {
+   "revenue_actual": null,
+   "revenue_guidance_prior": {
+    "value": 103.0,
+    "unit": "USD_millions",
+    "snippet": "Planet expects revenue to be in the range of approximately $101 million to $105 million",
+    "pattern": "Planet expects revenue to be in the range of approximately \\$(\\d+) million to \\$(\\d+) million",
+    "flags": 0,
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1836833/000119312526381874/pl-ex99_1.htm",
+    "source_sha256": "8f298d022eb27181716fe2daa8f5fbb9fc7714cec488f99a255d115aa49e64d9",
+    "extractor": "regex-v1:PL:revenue_guidance",
+    "low": 101.0,
+    "high": 105.0,
+    "verified": true
+   },
+   "revenue_guidance_next": {
+    "value": 115.5,
+    "unit": "USD_millions",
+    "snippet": "Planet expects revenue to be in the range of approximately $113 million to $118 million",
+    "pattern": "Planet expects revenue to be in the range of approximately \\$(\\d+) million to \\$(\\d+) million",
+    "flags": 0,
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1836833/000119312526493171/pl-ex99_1.htm",
+    "source_sha256": "1bfbf9c444349a07139a4ab761c1b557b6cf2b43bad790edcab55f25d76e57e4",
+    "extractor": "regex-v1:PL:revenue_guidance",
+    "low": 113.0,
+    "high": 118.0,
+    "verified": true
+   },
+   "revenue_prior_actual": {
+    "value": 116.1,
+    "unit": "USD_millions",
+    "snippet": "quarter revenue increased 58% year-over-year to a record $116.1 million",
+    "pattern": "quarter revenue (?:increased|grew) \\d+% year-over-year to a record \\$(\\d+(?:\\.\\d+)?) million",
+    "flags": 2,
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1836833/000119312526381874/pl-ex99_1.htm",
+    "source_sha256": "8f298d022eb27181716fe2daa8f5fbb9fc7714cec488f99a255d115aa49e64d9",
+    "extractor": "regex-v1:PL:revenue_actual",
+    "verified": true
+   },
+   "eps_diluted": null,
+   "gross_margin": null
+  },
+  "commentary": {
+   "text": "Planet delivered an outstanding third quarter across the board, with revenue of $107 million, representing 32% year-over-year growth, and strong gross margins, reflecting the scalability of our differentiated business model. Excitingly, our momentum continued into November, when we signed the largest deal in Planet's history, a \u20ac450 million contract expansion with a European Defense & Intelligence customer, further building on our recent wins in the satellite services market,",
+   "speaker": "Will Marshall, Planet's Co-Founder, Chief Executive Officer and Chairperson",
+   "snippet": "\"Planet delivered an outstanding third quarter across the board, with revenue of $107 million, representing 32% year-over-year growth, and strong gross margins, reflecting the scalability of our differentiated business model. Excitingly, our momentum continued into November, when we signed the largest deal in Planet's history, a \u20ac450 million contract expansion with a European Defense & Intelligence customer, further building on our recent wins in the satellite services market,\" said Will Marshall, Planet's Co-Founder, Chief Executive Officer and Chairperson",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1836833/000119312526493171/pl-ex99_1.htm",
+   "source_sha256": "1bfbf9c444349a07139a4ab761c1b557b6cf2b43bad790edcab55f25d76e57e4"
+  },
+  "surprise": null,
+  "validation": {
+   "checks": [
+    {
+     "field": "revenue_actual",
+     "ok": false,
+     "detail": "not found in source"
+    },
+    {
+     "field": "revenue_guidance_prior",
+     "ok": true,
+     "detail": "ok"
+    },
+    {
+     "field": "revenue_guidance_next",
+     "ok": true,
+     "detail": "ok"
+    },
+    {
+     "field": "revenue_prior_actual",
+     "ok": true,
+     "detail": "ok"
+    },
+    {
+     "field": "eps_diluted",
+     "ok": false,
+     "detail": "not found in source"
+    },
+    {
+     "field": "gross_margin",
+     "ok": false,
+     "detail": "not found in source"
+    }
+   ],
+   "missing_required": [
+    "revenue_actual"
+   ],
+   "all_required_verified": false,
+   "required_fields": [
+    "revenue_actual",
+    "revenue_guidance_prior",
+    "revenue_guidance_next",
+    "revenue_prior_actual"
+   ],
+   "optional_fields": {
+    "eps_diluted": "not_reported",
+    "gross_margin": "not_reported"
+   }
+  },
+  "status": "data_incomplete"
  }
 ]

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T14:08:24+00:00",
+ "generated_at": "2026-12-10T21:13:38+00:00",
  "model_version": "residual-factor-v1",
  "extractor_version": "regex-v1",
  "config": {
@@ -63,7 +63,7 @@
    "total_net_pnl": 489.18,
    "trades": 7,
    "excluded_funding_unavailable": 10,
-   "no_trades": 214,
+   "no_trades": 215,
    "hit_rate": 0.714,
    "avg_pnl_per_trade": 69.88,
    "pnl_std_per_trade": 112.28,
@@ -301,6 +301,7 @@
     489.18,
     489.18,
     489.18,
+    489.18,
     489.18
    ]
   },
@@ -334,7 +335,7 @@
    "total_net_pnl": 1013.17,
    "trades": 7,
    "excluded_funding_unavailable": 10,
-   "no_trades": 214,
+   "no_trades": 215,
    "hit_rate": 0.857,
    "avg_pnl_per_trade": 144.74,
    "pnl_std_per_trade": 154.94,
@@ -518,6 +519,7 @@
     853.56,
     853.56,
     853.56,
+    1013.17,
     1013.17,
     1013.17,
     1013.17,
@@ -605,7 +607,7 @@
    "total_net_pnl": 1013.17,
    "trades": 7,
    "excluded_funding_unavailable": 10,
-   "no_trades": 214,
+   "no_trades": 215,
    "hit_rate": 0.857,
    "avg_pnl_per_trade": 144.74,
    "pnl_std_per_trade": 154.94,
@@ -843,6 +845,7 @@
     1013.17,
     1013.17,
     1013.17,
+    1013.17,
     1013.17
    ]
   },
@@ -876,7 +879,7 @@
    "total_net_pnl": -2107.41,
    "trades": 81,
    "excluded_funding_unavailable": 28,
-   "no_trades": 122,
+   "no_trades": 123,
    "hit_rate": 0.284,
    "avg_pnl_per_trade": -26.02,
    "pnl_std_per_trade": 122.78,
@@ -1114,6 +1117,7 @@
     -2107.41,
     -2107.41,
     -2107.41,
+    -2107.41,
     -2107.41
    ]
   },
@@ -1147,7 +1151,7 @@
    "total_net_pnl": 1007.56,
    "trades": 8,
    "excluded_funding_unavailable": 11,
-   "no_trades": 212,
+   "no_trades": 213,
    "hit_rate": 0.75,
    "avg_pnl_per_trade": 125.95,
    "pnl_std_per_trade": 152.97,
@@ -1385,6 +1389,7 @@
     1007.56,
     1007.56,
     1007.56,
+    1007.56,
     1007.56
    ]
   },
@@ -1418,7 +1423,7 @@
    "total_net_pnl": 380.8,
    "trades": 14,
    "excluded_funding_unavailable": 10,
-   "no_trades": 207,
+   "no_trades": 208,
    "hit_rate": 0.5,
    "avg_pnl_per_trade": 27.2,
    "pnl_std_per_trade": 94.34,
@@ -1656,6 +1661,7 @@
     380.8,
     380.8,
     380.8,
+    380.8,
     380.8
    ]
   },
@@ -1689,7 +1695,7 @@
    "total_net_pnl": 457.25,
    "trades": 14,
    "excluded_funding_unavailable": 10,
-   "no_trades": 207,
+   "no_trades": 208,
    "hit_rate": 0.571,
    "avg_pnl_per_trade": 32.66,
    "pnl_std_per_trade": 87.78,
@@ -1927,6 +1933,7 @@
     457.25,
     457.25,
     457.25,
+    457.25,
     457.25
    ]
   },
@@ -1960,7 +1967,7 @@
    "total_net_pnl": 489.18,
    "trades": 7,
    "excluded_funding_unavailable": 6,
-   "no_trades": 218,
+   "no_trades": 219,
    "hit_rate": 0.714,
    "avg_pnl_per_trade": 69.88,
    "pnl_std_per_trade": 112.28,
@@ -2198,6 +2205,7 @@
     489.18,
     489.18,
     489.18,
+    489.18,
     489.18
    ]
   },
@@ -2231,7 +2239,7 @@
    "total_net_pnl": 100.69,
    "trades": 9,
    "excluded_funding_unavailable": 7,
-   "no_trades": 215,
+   "no_trades": 216,
    "hit_rate": 0.667,
    "avg_pnl_per_trade": 11.19,
    "pnl_std_per_trade": 46.88,
@@ -2469,6 +2477,7 @@
     100.69,
     100.69,
     100.69,
+    100.69,
     100.69
    ]
   },
@@ -2492,7 +2501,7 @@
    "total_net_pnl": 0.0,
    "trades": 0,
    "excluded_funding_unavailable": 0,
-   "no_trades": 231,
+   "no_trades": 232,
    "hit_rate": null,
    "avg_pnl_per_trade": null,
    "pnl_std_per_trade": null,
@@ -2500,6 +2509,7 @@
    "avg_holding_hours": null,
    "return_on_start_balance_pct": 0.0,
    "equity_curve": [
+    0.0,
     0.0,
     0.0,
     0.0,
@@ -2765,7 +2775,7 @@
    "total_net_pnl": 346.45,
    "trades": 17,
    "excluded_funding_unavailable": 0,
-   "no_trades": 214,
+   "no_trades": 215,
    "hit_rate": 0.471,
    "avg_pnl_per_trade": 20.38,
    "pnl_std_per_trade": 87.94,
@@ -3003,6 +3013,7 @@
     346.45,
     346.45,
     346.45,
+    346.45,
     346.45
    ]
   },
@@ -3036,7 +3047,7 @@
    "total_net_pnl": 863.79,
    "trades": 17,
    "excluded_funding_unavailable": 0,
-   "no_trades": 214,
+   "no_trades": 215,
    "hit_rate": 0.588,
    "avg_pnl_per_trade": 50.81,
    "pnl_std_per_trade": 134.28,
@@ -3274,6 +3285,7 @@
     863.79,
     863.79,
     863.79,
+    863.79,
     863.79
    ]
   },
@@ -3307,7 +3319,7 @@
    "total_net_pnl": 1068.0,
    "trades": 17,
    "excluded_funding_unavailable": 0,
-   "no_trades": 214,
+   "no_trades": 215,
    "hit_rate": 0.706,
    "avg_pnl_per_trade": 62.82,
    "pnl_std_per_trade": 129.5,
@@ -3545,6 +3557,7 @@
     1068.0,
     1068.0,
     1068.0,
+    1068.0,
     1068.0
    ]
   },
@@ -3578,7 +3591,7 @@
    "total_net_pnl": -2639.3,
    "trades": 109,
    "excluded_funding_unavailable": 0,
-   "no_trades": 122,
+   "no_trades": 123,
    "hit_rate": 0.312,
    "avg_pnl_per_trade": -24.21,
    "pnl_std_per_trade": 125.85,
@@ -3816,6 +3829,7 @@
     -2639.3,
     -2639.3,
     -2639.3,
+    -2639.3,
     -2639.3
    ]
   },
@@ -3849,7 +3863,7 @@
    "total_net_pnl": 849.22,
    "trades": 19,
    "excluded_funding_unavailable": 0,
-   "no_trades": 212,
+   "no_trades": 213,
    "hit_rate": 0.526,
    "avg_pnl_per_trade": 44.7,
    "pnl_std_per_trade": 127.92,
@@ -4087,6 +4101,7 @@
     849.22,
     849.22,
     849.22,
+    849.22,
     849.22
    ]
   },
@@ -4120,7 +4135,7 @@
    "total_net_pnl": 318.96,
    "trades": 24,
    "excluded_funding_unavailable": 0,
-   "no_trades": 207,
+   "no_trades": 208,
    "hit_rate": 0.458,
    "avg_pnl_per_trade": 13.29,
    "pnl_std_per_trade": 78.91,
@@ -4358,6 +4373,7 @@
     318.96,
     318.96,
     318.96,
+    318.96,
     318.96
    ]
   },
@@ -4391,7 +4407,7 @@
    "total_net_pnl": 393.54,
    "trades": 24,
    "excluded_funding_unavailable": 0,
-   "no_trades": 207,
+   "no_trades": 208,
    "hit_rate": 0.5,
    "avg_pnl_per_trade": 16.4,
    "pnl_std_per_trade": 74.45,
@@ -4629,6 +4645,7 @@
     393.54,
     393.54,
     393.54,
+    393.54,
     393.54
    ]
   },
@@ -4662,7 +4679,7 @@
    "total_net_pnl": 484.13,
    "trades": 13,
    "excluded_funding_unavailable": 0,
-   "no_trades": 218,
+   "no_trades": 219,
    "hit_rate": 0.615,
    "avg_pnl_per_trade": 37.24,
    "pnl_std_per_trade": 94.34,
@@ -4900,6 +4917,7 @@
     484.13,
     484.13,
     484.13,
+    484.13,
     484.13
    ]
   },
@@ -4933,7 +4951,7 @@
    "total_net_pnl": 15.98,
    "trades": 16,
    "excluded_funding_unavailable": 0,
-   "no_trades": 215,
+   "no_trades": 216,
    "hit_rate": 0.562,
    "avg_pnl_per_trade": 1.0,
    "pnl_std_per_trade": 49.62,
@@ -5171,6 +5189,7 @@
     15.98,
     15.98,
     15.98,
+    15.98,
     15.98
    ]
   },
@@ -5194,7 +5213,7 @@
    "total_net_pnl": 0.0,
    "trades": 0,
    "excluded_funding_unavailable": 0,
-   "no_trades": 231,
+   "no_trades": 232,
    "hit_rate": null,
    "avg_pnl_per_trade": null,
    "pnl_std_per_trade": null,
@@ -5202,6 +5221,7 @@
    "avg_holding_hours": null,
    "return_on_start_balance_pct": 0.0,
    "equity_curve": [
+    0.0,
     0.0,
     0.0,
     0.0,
@@ -5467,7 +5487,7 @@
    "total_net_pnl": 360.97,
    "trades": 17,
    "excluded_funding_unavailable": 0,
-   "no_trades": 214,
+   "no_trades": 215,
    "hit_rate": 0.529,
    "avg_pnl_per_trade": 21.23,
    "pnl_std_per_trade": 87.63,
@@ -5705,6 +5725,7 @@
     360.97,
     360.97,
     360.97,
+    360.97,
     360.97
    ]
   },
@@ -5738,7 +5759,7 @@
    "total_net_pnl": 869.1,
    "trades": 17,
    "excluded_funding_unavailable": 0,
-   "no_trades": 214,
+   "no_trades": 215,
    "hit_rate": 0.588,
    "avg_pnl_per_trade": 51.12,
    "pnl_std_per_trade": 134.19,
@@ -5976,6 +5997,7 @@
     869.1,
     869.1,
     869.1,
+    869.1,
     869.1
    ]
   },
@@ -6009,7 +6031,7 @@
    "total_net_pnl": 1073.61,
    "trades": 17,
    "excluded_funding_unavailable": 0,
-   "no_trades": 214,
+   "no_trades": 215,
    "hit_rate": 0.706,
    "avg_pnl_per_trade": 63.15,
    "pnl_std_per_trade": 129.41,
@@ -6247,6 +6269,7 @@
     1073.61,
     1073.61,
     1073.61,
+    1073.61,
     1073.61
    ]
   },
@@ -6280,7 +6303,7 @@
    "total_net_pnl": -2613.94,
    "trades": 109,
    "excluded_funding_unavailable": 0,
-   "no_trades": 122,
+   "no_trades": 123,
    "hit_rate": 0.312,
    "avg_pnl_per_trade": -23.98,
    "pnl_std_per_trade": 125.83,
@@ -6518,6 +6541,7 @@
     -2613.94,
     -2613.94,
     -2613.94,
+    -2613.94,
     -2613.94
    ]
   },
@@ -6551,7 +6575,7 @@
    "total_net_pnl": 854.58,
    "trades": 19,
    "excluded_funding_unavailable": 0,
-   "no_trades": 212,
+   "no_trades": 213,
    "hit_rate": 0.526,
    "avg_pnl_per_trade": 44.98,
    "pnl_std_per_trade": 127.85,
@@ -6789,6 +6813,7 @@
     854.58,
     854.58,
     854.58,
+    854.58,
     854.58
    ]
   },
@@ -6822,7 +6847,7 @@
    "total_net_pnl": 333.73,
    "trades": 24,
    "excluded_funding_unavailable": 0,
-   "no_trades": 207,
+   "no_trades": 208,
    "hit_rate": 0.5,
    "avg_pnl_per_trade": 13.91,
    "pnl_std_per_trade": 78.76,
@@ -7060,6 +7085,7 @@
     333.73,
     333.73,
     333.73,
+    333.73,
     333.73
    ]
   },
@@ -7093,7 +7119,7 @@
    "total_net_pnl": 408.31,
    "trades": 24,
    "excluded_funding_unavailable": 0,
-   "no_trades": 207,
+   "no_trades": 208,
    "hit_rate": 0.542,
    "avg_pnl_per_trade": 17.01,
    "pnl_std_per_trade": 74.29,
@@ -7331,6 +7357,7 @@
     408.31,
     408.31,
     408.31,
+    408.31,
     408.31
    ]
   },
@@ -7364,7 +7391,7 @@
    "total_net_pnl": 494.43,
    "trades": 13,
    "excluded_funding_unavailable": 0,
-   "no_trades": 218,
+   "no_trades": 219,
    "hit_rate": 0.692,
    "avg_pnl_per_trade": 38.03,
    "pnl_std_per_trade": 94.01,
@@ -7602,6 +7629,7 @@
     494.43,
     494.43,
     494.43,
+    494.43,
     494.43
    ]
   },
@@ -7635,7 +7663,7 @@
    "total_net_pnl": 25.2,
    "trades": 16,
    "excluded_funding_unavailable": 0,
-   "no_trades": 215,
+   "no_trades": 216,
    "hit_rate": 0.562,
    "avg_pnl_per_trade": 1.57,
    "pnl_std_per_trade": 49.55,
@@ -7873,6 +7901,7 @@
     25.2,
     25.2,
     25.2,
+    25.2,
     25.2
    ]
   }
@@ -7908,7 +7937,7 @@
    "total_net_pnl": 240.99,
    "trades": 17,
    "excluded_funding_unavailable": 0,
-   "no_trades": 214,
+   "no_trades": 215,
    "hit_rate": 0.412,
    "avg_pnl_per_trade": 14.18,
    "pnl_std_per_trade": 88.47,
@@ -8146,6 +8175,7 @@
     240.99,
     240.99,
     240.99,
+    240.99,
     240.99
    ]
   },
@@ -8179,7 +8209,7 @@
    "total_net_pnl": 811.42,
    "trades": 17,
    "excluded_funding_unavailable": 0,
-   "no_trades": 214,
+   "no_trades": 215,
    "hit_rate": 0.529,
    "avg_pnl_per_trade": 47.73,
    "pnl_std_per_trade": 135.78,
@@ -8417,6 +8447,7 @@
     811.42,
     811.42,
     811.42,
+    811.42,
     811.42
    ]
   },
@@ -8450,7 +8481,7 @@
    "total_net_pnl": 1014.41,
    "trades": 17,
    "excluded_funding_unavailable": 0,
-   "no_trades": 214,
+   "no_trades": 215,
    "hit_rate": 0.647,
    "avg_pnl_per_trade": 59.67,
    "pnl_std_per_trade": 131.23,
@@ -8688,6 +8719,7 @@
     1014.41,
     1014.41,
     1014.41,
+    1014.41,
     1014.41
    ]
   },
@@ -8721,7 +8753,7 @@
    "total_net_pnl": -2795.3,
    "trades": 109,
    "excluded_funding_unavailable": 0,
-   "no_trades": 122,
+   "no_trades": 123,
    "hit_rate": 0.303,
    "avg_pnl_per_trade": -25.64,
    "pnl_std_per_trade": 126.43,
@@ -8959,6 +8991,7 @@
     -2795.3,
     -2795.3,
     -2795.3,
+    -2795.3,
     -2795.3
    ]
   },
@@ -8992,7 +9025,7 @@
    "total_net_pnl": 796.85,
    "trades": 19,
    "excluded_funding_unavailable": 0,
-   "no_trades": 212,
+   "no_trades": 213,
    "hit_rate": 0.474,
    "avg_pnl_per_trade": 41.94,
    "pnl_std_per_trade": 129.18,
@@ -9230,6 +9263,7 @@
     796.85,
     796.85,
     796.85,
+    796.85,
     796.85
    ]
   },
@@ -9263,7 +9297,7 @@
    "total_net_pnl": 212.14,
    "trades": 24,
    "excluded_funding_unavailable": 0,
-   "no_trades": 207,
+   "no_trades": 208,
    "hit_rate": 0.417,
    "avg_pnl_per_trade": 8.84,
    "pnl_std_per_trade": 78.82,
@@ -9501,6 +9535,7 @@
     212.14,
     212.14,
     212.14,
+    212.14,
     212.14
    ]
   },
@@ -9534,7 +9569,7 @@
    "total_net_pnl": 287.97,
    "trades": 24,
    "excluded_funding_unavailable": 0,
-   "no_trades": 207,
+   "no_trades": 208,
    "hit_rate": 0.458,
    "avg_pnl_per_trade": 12.0,
    "pnl_std_per_trade": 74.37,
@@ -9772,6 +9807,7 @@
     287.97,
     287.97,
     287.97,
+    287.97,
     287.97
    ]
   },
@@ -9805,7 +9841,7 @@
    "total_net_pnl": 397.79,
    "trades": 13,
    "excluded_funding_unavailable": 0,
-   "no_trades": 218,
+   "no_trades": 219,
    "hit_rate": 0.538,
    "avg_pnl_per_trade": 30.6,
    "pnl_std_per_trade": 95.36,
@@ -10043,6 +10079,7 @@
     397.79,
     397.79,
     397.79,
+    397.79,
     397.79
    ]
   },
@@ -10076,7 +10113,7 @@
    "total_net_pnl": -67.32,
    "trades": 16,
    "excluded_funding_unavailable": 0,
-   "no_trades": 215,
+   "no_trades": 216,
    "hit_rate": 0.5,
    "avg_pnl_per_trade": -4.21,
    "pnl_std_per_trade": 47.29,
@@ -10314,6 +10351,7 @@
     -67.32,
     -67.32,
     -67.32,
+    -67.32,
     -67.32
    ]
   }
@@ -10339,7 +10377,7 @@
    "total_net_pnl": 0.0,
    "trades": 0,
    "excluded_funding_unavailable": 0,
-   "no_trades": 46,
+   "no_trades": 47,
    "hit_rate": null,
    "avg_pnl_per_trade": null,
    "pnl_std_per_trade": null,
@@ -10347,6 +10385,7 @@
    "avg_holding_hours": null,
    "return_on_start_balance_pct": 0.0,
    "equity_curve": [
+    0.0,
     0.0,
     0.0,
     0.0,
@@ -10415,7 +10454,7 @@
    "total_net_pnl": 0.0,
    "trades": 0,
    "excluded_funding_unavailable": 0,
-   "no_trades": 46,
+   "no_trades": 47,
    "hit_rate": null,
    "avg_pnl_per_trade": null,
    "pnl_std_per_trade": null,
@@ -10423,6 +10462,7 @@
    "avg_holding_hours": null,
    "return_on_start_balance_pct": 0.0,
    "equity_curve": [
+    0.0,
     0.0,
     0.0,
     0.0,
@@ -10491,7 +10531,7 @@
    "total_net_pnl": 0.0,
    "trades": 0,
    "excluded_funding_unavailable": 0,
-   "no_trades": 46,
+   "no_trades": 47,
    "hit_rate": null,
    "avg_pnl_per_trade": null,
    "pnl_std_per_trade": null,
@@ -10499,6 +10539,7 @@
    "avg_holding_hours": null,
    "return_on_start_balance_pct": 0.0,
    "equity_curve": [
+    0.0,
     0.0,
     0.0,
     0.0,
@@ -10577,7 +10618,7 @@
    "total_net_pnl": -2369.07,
    "trades": 36,
    "excluded_funding_unavailable": 0,
-   "no_trades": 10,
+   "no_trades": 11,
    "hit_rate": 0.167,
    "avg_pnl_per_trade": -65.81,
    "pnl_std_per_trade": 80.4,
@@ -10630,6 +10671,7 @@
     -2369.07,
     -2369.07,
     -2369.07,
+    -2369.07,
     -2369.07
    ]
   },
@@ -10653,7 +10695,7 @@
    "total_net_pnl": 0.0,
    "trades": 0,
    "excluded_funding_unavailable": 0,
-   "no_trades": 46,
+   "no_trades": 47,
    "hit_rate": null,
    "avg_pnl_per_trade": null,
    "pnl_std_per_trade": null,
@@ -10661,6 +10703,7 @@
    "avg_holding_hours": null,
    "return_on_start_balance_pct": 0.0,
    "equity_curve": [
+    0.0,
     0.0,
     0.0,
     0.0,
@@ -10729,7 +10772,7 @@
    "total_net_pnl": 0.0,
    "trades": 0,
    "excluded_funding_unavailable": 0,
-   "no_trades": 46,
+   "no_trades": 47,
    "hit_rate": null,
    "avg_pnl_per_trade": null,
    "pnl_std_per_trade": null,
@@ -10737,6 +10780,7 @@
    "avg_holding_hours": null,
    "return_on_start_balance_pct": 0.0,
    "equity_curve": [
+    0.0,
     0.0,
     0.0,
     0.0,
@@ -10805,7 +10849,7 @@
    "total_net_pnl": 0.0,
    "trades": 0,
    "excluded_funding_unavailable": 0,
-   "no_trades": 46,
+   "no_trades": 47,
    "hit_rate": null,
    "avg_pnl_per_trade": null,
    "pnl_std_per_trade": null,
@@ -10813,6 +10857,7 @@
    "avg_holding_hours": null,
    "return_on_start_balance_pct": 0.0,
    "equity_curve": [
+    0.0,
     0.0,
     0.0,
     0.0,
@@ -10881,7 +10926,7 @@
    "total_net_pnl": 0.0,
    "trades": 0,
    "excluded_funding_unavailable": 0,
-   "no_trades": 46,
+   "no_trades": 47,
    "hit_rate": null,
    "avg_pnl_per_trade": null,
    "pnl_std_per_trade": null,
@@ -10889,6 +10934,7 @@
    "avg_holding_hours": null,
    "return_on_start_balance_pct": 0.0,
    "equity_curve": [
+    0.0,
     0.0,
     0.0,
     0.0,
@@ -10957,7 +11003,7 @@
    "total_net_pnl": 0.0,
    "trades": 0,
    "excluded_funding_unavailable": 0,
-   "no_trades": 46,
+   "no_trades": 47,
    "hit_rate": null,
    "avg_pnl_per_trade": null,
    "pnl_std_per_trade": null,
@@ -11010,14 +11056,15 @@
     0.0,
     0.0,
     0.0,
+    0.0,
     0.0
    ]
   }
  },
  "summary_last_90d_window": {
   "from_ms": 1790262757000,
-  "to_ms": 1796904821000,
-  "events": 46
+  "to_ms": 1796936717000,
+  "events": 47
  },
  "funding_caps": {
   "SMHUSDT": 0.000334,
@@ -11106,7 +11153,7 @@
    "total_net_pnl": 489.18,
    "trades": 7,
    "excluded_funding_unavailable": 4,
-   "no_trades": 128,
+   "no_trades": 129,
    "hit_rate": 0.714,
    "avg_pnl_per_trade": 69.88,
    "pnl_std_per_trade": 112.28,
@@ -11252,6 +11299,7 @@
     489.18,
     489.18,
     489.18,
+    489.18,
     489.18
    ]
   },
@@ -11285,7 +11333,7 @@
    "total_net_pnl": -2107.41,
    "trades": 81,
    "excluded_funding_unavailable": 15,
-   "no_trades": 43,
+   "no_trades": 44,
    "hit_rate": 0.284,
    "avg_pnl_per_trade": -26.02,
    "pnl_std_per_trade": 122.78,
@@ -11431,6 +11479,7 @@
     -2107.41,
     -2107.41,
     -2107.41,
+    -2107.41,
     -2107.41
    ]
   },
@@ -11464,7 +11513,7 @@
    "total_net_pnl": 1013.17,
    "trades": 7,
    "excluded_funding_unavailable": 4,
-   "no_trades": 128,
+   "no_trades": 129,
    "hit_rate": 0.857,
    "avg_pnl_per_trade": 144.74,
    "pnl_std_per_trade": 154.94,
@@ -11610,12 +11659,13 @@
     1013.17,
     1013.17,
     1013.17,
+    1013.17,
     1013.17
    ]
   }
  },
  "holdout": {
-  "split_utc": "2026-09-11T12:13Z",
+  "split_utc": "2026-09-11T21:05Z",
   "params": {
    "mode": 1,
    "k": 5.0,
@@ -11653,7 +11703,7 @@
   },
   "variant": "agreement",
   "in_sample_events": 185,
-  "out_of_sample_events": 46,
+  "out_of_sample_events": 47,
   "out_of_sample_days": 90,
   "conservative": {
    "in_sample": {
@@ -14243,7 +14293,7 @@
    }
   },
   "new_companies": {
-   "releases": 132,
+   "releases": 133,
    "summary": {
     "residual": {
      "sharpe_per_trade": 1.152,
@@ -14275,7 +14325,7 @@
      "total_net_pnl": 171.31,
      "trades": 2,
      "excluded_funding_unavailable": 0,
-     "no_trades": 130,
+     "no_trades": 131,
      "hit_rate": 1.0,
      "avg_pnl_per_trade": 85.66,
      "pnl_std_per_trade": 74.33,
@@ -14414,6 +14464,7 @@
       171.31,
       171.31,
       171.31,
+      171.31,
       171.31
      ]
     },
@@ -14447,7 +14498,7 @@
      "total_net_pnl": 526.14,
      "trades": 2,
      "excluded_funding_unavailable": 0,
-     "no_trades": 130,
+     "no_trades": 131,
      "hit_rate": 1.0,
      "avg_pnl_per_trade": 263.07,
      "pnl_std_per_trade": 146.31,
@@ -14555,6 +14606,7 @@
       366.53,
       366.53,
       366.53,
+      526.14,
       526.14,
       526.14,
       526.14,
@@ -14619,7 +14671,7 @@
      "total_net_pnl": 526.14,
      "trades": 2,
      "excluded_funding_unavailable": 0,
-     "no_trades": 130,
+     "no_trades": 131,
      "hit_rate": 1.0,
      "avg_pnl_per_trade": 263.07,
      "pnl_std_per_trade": 146.31,
@@ -14758,6 +14810,7 @@
       526.14,
       526.14,
       526.14,
+      526.14,
       526.14
      ]
     },
@@ -14791,7 +14844,7 @@
      "total_net_pnl": -1262.82,
      "trades": 48,
      "excluded_funding_unavailable": 10,
-     "no_trades": 74,
+     "no_trades": 75,
      "hit_rate": 0.292,
      "avg_pnl_per_trade": -26.31,
      "pnl_std_per_trade": 129.41,
@@ -14930,6 +14983,7 @@
       -1463.85,
       -1262.82,
       -1262.82,
+      -1262.82,
       -1262.82
      ]
     },
@@ -14963,7 +15017,7 @@
      "total_net_pnl": 520.53,
      "trades": 3,
      "excluded_funding_unavailable": 1,
-     "no_trades": 128,
+     "no_trades": 129,
      "hit_rate": 0.667,
      "avg_pnl_per_trade": 173.51,
      "pnl_std_per_trade": 186.46,
@@ -15102,6 +15156,7 @@
       520.53,
       520.53,
       520.53,
+      520.53,
       520.53
      ]
     },
@@ -15135,7 +15190,7 @@
      "total_net_pnl": 165.2,
      "trades": 3,
      "excluded_funding_unavailable": 0,
-     "no_trades": 129,
+     "no_trades": 130,
      "hit_rate": 0.667,
      "avg_pnl_per_trade": 55.07,
      "pnl_std_per_trade": 74.63,
@@ -15274,6 +15329,7 @@
       165.2,
       165.2,
       165.2,
+      165.2,
       165.2
      ]
     },
@@ -15307,7 +15363,7 @@
      "total_net_pnl": 170.41,
      "trades": 3,
      "excluded_funding_unavailable": 0,
-     "no_trades": 129,
+     "no_trades": 130,
      "hit_rate": 0.667,
      "avg_pnl_per_trade": 56.8,
      "pnl_std_per_trade": 72.53,
@@ -15446,6 +15502,7 @@
       170.41,
       170.41,
       170.41,
+      170.41,
       170.41
      ]
     },
@@ -15479,7 +15536,7 @@
      "total_net_pnl": 171.31,
      "trades": 2,
      "excluded_funding_unavailable": 0,
-     "no_trades": 130,
+     "no_trades": 131,
      "hit_rate": 1.0,
      "avg_pnl_per_trade": 85.66,
      "pnl_std_per_trade": 74.33,
@@ -15618,6 +15675,7 @@
       171.31,
       171.31,
       171.31,
+      171.31,
       171.31
      ]
     },
@@ -15651,7 +15709,7 @@
      "total_net_pnl": 32.2,
      "trades": 2,
      "excluded_funding_unavailable": 0,
-     "no_trades": 130,
+     "no_trades": 131,
      "hit_rate": 0.5,
      "avg_pnl_per_trade": 16.1,
      "pnl_std_per_trade": 24.04,
@@ -15790,6 +15848,7 @@
       32.2,
       32.2,
       32.2,
+      32.2,
       32.2
      ]
     }
@@ -15825,7 +15884,7 @@
      "total_net_pnl": 171.31,
      "trades": 2,
      "excluded_funding_unavailable": 0,
-     "no_trades": 130,
+     "no_trades": 131,
      "hit_rate": 1.0,
      "avg_pnl_per_trade": 85.66,
      "pnl_std_per_trade": 74.33,
@@ -15964,6 +16023,7 @@
       171.31,
       171.31,
       171.31,
+      171.31,
       171.31
      ]
     },
@@ -15997,7 +16057,7 @@
      "total_net_pnl": 526.14,
      "trades": 2,
      "excluded_funding_unavailable": 0,
-     "no_trades": 130,
+     "no_trades": 131,
      "hit_rate": 1.0,
      "avg_pnl_per_trade": 263.07,
      "pnl_std_per_trade": 146.31,
@@ -16105,6 +16165,7 @@
       366.53,
       366.53,
       366.53,
+      526.14,
       526.14,
       526.14,
       526.14,
@@ -16169,7 +16230,7 @@
      "total_net_pnl": 526.14,
      "trades": 2,
      "excluded_funding_unavailable": 0,
-     "no_trades": 130,
+     "no_trades": 131,
      "hit_rate": 1.0,
      "avg_pnl_per_trade": 263.07,
      "pnl_std_per_trade": 146.31,
@@ -16308,6 +16369,7 @@
       526.14,
       526.14,
       526.14,
+      526.14,
       526.14
      ]
     },
@@ -16341,7 +16403,7 @@
      "total_net_pnl": -1113.86,
      "trades": 58,
      "excluded_funding_unavailable": 0,
-     "no_trades": 74,
+     "no_trades": 75,
      "hit_rate": 0.328,
      "avg_pnl_per_trade": -19.2,
      "pnl_std_per_trade": 144.79,
@@ -16480,6 +16542,7 @@
       -1314.89,
       -1113.86,
       -1113.86,
+      -1113.86,
       -1113.86
      ]
     },
@@ -16513,7 +16576,7 @@
      "total_net_pnl": 511.57,
      "trades": 4,
      "excluded_funding_unavailable": 0,
-     "no_trades": 128,
+     "no_trades": 129,
      "hit_rate": 0.5,
      "avg_pnl_per_trade": 127.89,
      "pnl_std_per_trade": 177.49,
@@ -16652,6 +16715,7 @@
       511.57,
       511.57,
       511.57,
+      511.57,
       511.57
      ]
     },
@@ -16685,7 +16749,7 @@
      "total_net_pnl": 165.2,
      "trades": 3,
      "excluded_funding_unavailable": 0,
-     "no_trades": 129,
+     "no_trades": 130,
      "hit_rate": 0.667,
      "avg_pnl_per_trade": 55.07,
      "pnl_std_per_trade": 74.63,
@@ -16824,6 +16888,7 @@
       165.2,
       165.2,
       165.2,
+      165.2,
       165.2
      ]
     },
@@ -16857,7 +16922,7 @@
      "total_net_pnl": 170.41,
      "trades": 3,
      "excluded_funding_unavailable": 0,
-     "no_trades": 129,
+     "no_trades": 130,
      "hit_rate": 0.667,
      "avg_pnl_per_trade": 56.8,
      "pnl_std_per_trade": 72.53,
@@ -16996,6 +17061,7 @@
       170.41,
       170.41,
       170.41,
+      170.41,
       170.41
      ]
     },
@@ -17029,7 +17095,7 @@
      "total_net_pnl": 171.31,
      "trades": 2,
      "excluded_funding_unavailable": 0,
-     "no_trades": 130,
+     "no_trades": 131,
      "hit_rate": 1.0,
      "avg_pnl_per_trade": 85.66,
      "pnl_std_per_trade": 74.33,
@@ -17168,6 +17234,7 @@
       171.31,
       171.31,
       171.31,
+      171.31,
       171.31
      ]
     },
@@ -17201,7 +17268,7 @@
      "total_net_pnl": 32.2,
      "trades": 2,
      "excluded_funding_unavailable": 0,
-     "no_trades": 130,
+     "no_trades": 131,
      "hit_rate": 0.5,
      "avg_pnl_per_trade": 16.1,
      "pnl_std_per_trade": 24.04,
@@ -17340,6 +17407,7 @@
       32.2,
       32.2,
       32.2,
+      32.2,
       32.2
      ]
     }
@@ -17364,7 +17432,7 @@
    }
   },
   "prospective": {
-   "releases": 44,
+   "releases": 45,
    "summary": {
     "residual": {
      "sharpe_per_trade": null,
@@ -17386,7 +17454,7 @@
      "total_net_pnl": 0.0,
      "trades": 0,
      "excluded_funding_unavailable": 0,
-     "no_trades": 44,
+     "no_trades": 45,
      "hit_rate": null,
      "avg_pnl_per_trade": null,
      "pnl_std_per_trade": null,
@@ -17394,6 +17462,7 @@
      "avg_holding_hours": null,
      "return_on_start_balance_pct": 0.0,
      "equity_curve": [
+      0.0,
       0.0,
       0.0,
       0.0,
@@ -17460,7 +17529,7 @@
      "total_net_pnl": 0.0,
      "trades": 0,
      "excluded_funding_unavailable": 0,
-     "no_trades": 44,
+     "no_trades": 45,
      "hit_rate": null,
      "avg_pnl_per_trade": null,
      "pnl_std_per_trade": null,
@@ -17468,6 +17537,7 @@
      "avg_holding_hours": null,
      "return_on_start_balance_pct": 0.0,
      "equity_curve": [
+      0.0,
       0.0,
       0.0,
       0.0,
@@ -17534,7 +17604,7 @@
      "total_net_pnl": 0.0,
      "trades": 0,
      "excluded_funding_unavailable": 0,
-     "no_trades": 44,
+     "no_trades": 45,
      "hit_rate": null,
      "avg_pnl_per_trade": null,
      "pnl_std_per_trade": null,
@@ -17542,6 +17612,7 @@
      "avg_holding_hours": null,
      "return_on_start_balance_pct": 0.0,
      "equity_curve": [
+      0.0,
       0.0,
       0.0,
       0.0,
@@ -17618,7 +17689,7 @@
      "total_net_pnl": -2173.52,
      "trades": 34,
      "excluded_funding_unavailable": 0,
-     "no_trades": 10,
+     "no_trades": 11,
      "hit_rate": 0.176,
      "avg_pnl_per_trade": -63.93,
      "pnl_std_per_trade": 82.15,
@@ -17669,6 +17740,7 @@
       -2173.52,
       -2173.52,
       -2173.52,
+      -2173.52,
       -2173.52
      ]
     },
@@ -17692,7 +17764,7 @@
      "total_net_pnl": 0.0,
      "trades": 0,
      "excluded_funding_unavailable": 0,
-     "no_trades": 44,
+     "no_trades": 45,
      "hit_rate": null,
      "avg_pnl_per_trade": null,
      "pnl_std_per_trade": null,
@@ -17700,6 +17772,7 @@
      "avg_holding_hours": null,
      "return_on_start_balance_pct": 0.0,
      "equity_curve": [
+      0.0,
       0.0,
       0.0,
       0.0,
@@ -17766,7 +17839,7 @@
      "total_net_pnl": 0.0,
      "trades": 0,
      "excluded_funding_unavailable": 0,
-     "no_trades": 44,
+     "no_trades": 45,
      "hit_rate": null,
      "avg_pnl_per_trade": null,
      "pnl_std_per_trade": null,
@@ -17774,6 +17847,7 @@
      "avg_holding_hours": null,
      "return_on_start_balance_pct": 0.0,
      "equity_curve": [
+      0.0,
       0.0,
       0.0,
       0.0,
@@ -17840,7 +17914,7 @@
      "total_net_pnl": 0.0,
      "trades": 0,
      "excluded_funding_unavailable": 0,
-     "no_trades": 44,
+     "no_trades": 45,
      "hit_rate": null,
      "avg_pnl_per_trade": null,
      "pnl_std_per_trade": null,
@@ -17848,6 +17922,7 @@
      "avg_holding_hours": null,
      "return_on_start_balance_pct": 0.0,
      "equity_curve": [
+      0.0,
       0.0,
       0.0,
       0.0,
@@ -17914,7 +17989,7 @@
      "total_net_pnl": 0.0,
      "trades": 0,
      "excluded_funding_unavailable": 0,
-     "no_trades": 44,
+     "no_trades": 45,
      "hit_rate": null,
      "avg_pnl_per_trade": null,
      "pnl_std_per_trade": null,
@@ -17922,6 +17997,7 @@
      "avg_holding_hours": null,
      "return_on_start_balance_pct": 0.0,
      "equity_curve": [
+      0.0,
       0.0,
       0.0,
       0.0,
@@ -17988,7 +18064,7 @@
      "total_net_pnl": 0.0,
      "trades": 0,
      "excluded_funding_unavailable": 0,
-     "no_trades": 44,
+     "no_trades": 45,
      "hit_rate": null,
      "avg_pnl_per_trade": null,
      "pnl_std_per_trade": null,
@@ -17996,6 +18072,7 @@
      "avg_holding_hours": null,
      "return_on_start_balance_pct": 0.0,
      "equity_curve": [
+      0.0,
       0.0,
       0.0,
       0.0,
@@ -18064,7 +18141,7 @@
      "total_net_pnl": 0.0,
      "trades": 0,
      "excluded_funding_unavailable": 0,
-     "no_trades": 44,
+     "no_trades": 45,
      "hit_rate": null,
      "avg_pnl_per_trade": null,
      "pnl_std_per_trade": null,
@@ -18072,6 +18149,7 @@
      "avg_holding_hours": null,
      "return_on_start_balance_pct": 0.0,
      "equity_curve": [
+      0.0,
       0.0,
       0.0,
       0.0,
@@ -18138,7 +18216,7 @@
      "total_net_pnl": 0.0,
      "trades": 0,
      "excluded_funding_unavailable": 0,
-     "no_trades": 44,
+     "no_trades": 45,
      "hit_rate": null,
      "avg_pnl_per_trade": null,
      "pnl_std_per_trade": null,
@@ -18146,6 +18224,7 @@
      "avg_holding_hours": null,
      "return_on_start_balance_pct": 0.0,
      "equity_curve": [
+      0.0,
       0.0,
       0.0,
       0.0,
@@ -18212,7 +18291,7 @@
      "total_net_pnl": 0.0,
      "trades": 0,
      "excluded_funding_unavailable": 0,
-     "no_trades": 44,
+     "no_trades": 45,
      "hit_rate": null,
      "avg_pnl_per_trade": null,
      "pnl_std_per_trade": null,
@@ -18220,6 +18299,7 @@
      "avg_holding_hours": null,
      "return_on_start_balance_pct": 0.0,
      "equity_curve": [
+      0.0,
       0.0,
       0.0,
       0.0,
@@ -18296,7 +18376,7 @@
      "total_net_pnl": -2173.52,
      "trades": 34,
      "excluded_funding_unavailable": 0,
-     "no_trades": 10,
+     "no_trades": 11,
      "hit_rate": 0.176,
      "avg_pnl_per_trade": -63.93,
      "pnl_std_per_trade": 82.15,
@@ -18347,6 +18427,7 @@
       -2173.52,
       -2173.52,
       -2173.52,
+      -2173.52,
       -2173.52
      ]
     },
@@ -18370,7 +18451,7 @@
      "total_net_pnl": 0.0,
      "trades": 0,
      "excluded_funding_unavailable": 0,
-     "no_trades": 44,
+     "no_trades": 45,
      "hit_rate": null,
      "avg_pnl_per_trade": null,
      "pnl_std_per_trade": null,
@@ -18378,6 +18459,7 @@
      "avg_holding_hours": null,
      "return_on_start_balance_pct": 0.0,
      "equity_curve": [
+      0.0,
       0.0,
       0.0,
       0.0,
@@ -18444,7 +18526,7 @@
      "total_net_pnl": 0.0,
      "trades": 0,
      "excluded_funding_unavailable": 0,
-     "no_trades": 44,
+     "no_trades": 45,
      "hit_rate": null,
      "avg_pnl_per_trade": null,
      "pnl_std_per_trade": null,
@@ -18452,6 +18534,7 @@
      "avg_holding_hours": null,
      "return_on_start_balance_pct": 0.0,
      "equity_curve": [
+      0.0,
       0.0,
       0.0,
       0.0,
@@ -18518,7 +18601,7 @@
      "total_net_pnl": 0.0,
      "trades": 0,
      "excluded_funding_unavailable": 0,
-     "no_trades": 44,
+     "no_trades": 45,
      "hit_rate": null,
      "avg_pnl_per_trade": null,
      "pnl_std_per_trade": null,
@@ -18526,6 +18609,7 @@
      "avg_holding_hours": null,
      "return_on_start_balance_pct": 0.0,
      "equity_curve": [
+      0.0,
       0.0,
       0.0,
       0.0,
@@ -18592,7 +18676,7 @@
      "total_net_pnl": 0.0,
      "trades": 0,
      "excluded_funding_unavailable": 0,
-     "no_trades": 44,
+     "no_trades": 45,
      "hit_rate": null,
      "avg_pnl_per_trade": null,
      "pnl_std_per_trade": null,
@@ -18600,6 +18684,7 @@
      "avg_holding_hours": null,
      "return_on_start_balance_pct": 0.0,
      "equity_curve": [
+      0.0,
       0.0,
       0.0,
       0.0,
@@ -18666,7 +18751,7 @@
      "total_net_pnl": 0.0,
      "trades": 0,
      "excluded_funding_unavailable": 0,
-     "no_trades": 44,
+     "no_trades": 45,
      "hit_rate": null,
      "avg_pnl_per_trade": null,
      "pnl_std_per_trade": null,
@@ -18674,6 +18759,7 @@
      "avg_holding_hours": null,
      "return_on_start_balance_pct": 0.0,
      "equity_curve": [
+      0.0,
       0.0,
       0.0,
       0.0,
@@ -54215,6 +54301,129 @@
     ],
     "missing_required": [
      "revenue_guidance_next"
+    ],
+    "all_required_verified": false,
+    "required_fields": [
+     "revenue_actual",
+     "revenue_guidance_prior",
+     "revenue_guidance_next",
+     "revenue_prior_actual"
+    ],
+    "optional_fields": {
+     "eps_diluted": "not_reported",
+     "gross_margin": "not_reported"
+    }
+   },
+   "status": "data_incomplete"
+  },
+  {
+   "event_id": "PL-2026-12-10",
+   "consensus": null,
+   "ticker": "PL",
+   "company_symbol": "PLUSDT",
+   "sector_group": "software",
+   "cik": 1836833,
+   "accession": "0001193125-26-493171",
+   "release_utc": "2026-12-10T21:05:17Z",
+   "release_ms": 1796936717000,
+   "release_session": "after_market",
+   "source": {
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1836833/000119312526493171/pl-ex99_1.htm",
+    "filing_index_url": "https://www.sec.gov/Archives/edgar/data/1836833/000119312526493171/",
+    "sha256": null,
+    "cache_file": "data/cache/cf9b19b5bf02c93d72a47140.bin"
+   },
+   "prior_source": {
+    "press_release_url": "https://www.sec.gov/Archives/edgar/data/1836833/000119312526381874/pl-ex99_1.htm",
+    "filing_index_url": "https://www.sec.gov/Archives/edgar/data/1836833/000119312526381874/",
+    "accession": "0001193125-26-381874",
+    "cache_file": "data/cache/c4ef565d52c1dcc2c331c574.bin"
+   },
+   "earnings": {
+    "revenue_actual": null,
+    "revenue_guidance_prior": {
+     "value": 103.0,
+     "unit": "USD_millions",
+     "snippet": "Planet expects revenue to be in the range of approximately $101 million to $105 million",
+     "pattern": "Planet expects revenue to be in the range of approximately \\$(\\d+) million to \\$(\\d+) million",
+     "flags": 0,
+     "source_url": "https://www.sec.gov/Archives/edgar/data/1836833/000119312526381874/pl-ex99_1.htm",
+     "source_sha256": "8f298d022eb27181716fe2daa8f5fbb9fc7714cec488f99a255d115aa49e64d9",
+     "extractor": "regex-v1:PL:revenue_guidance",
+     "low": 101.0,
+     "high": 105.0,
+     "verified": true
+    },
+    "revenue_guidance_next": {
+     "value": 115.5,
+     "unit": "USD_millions",
+     "snippet": "Planet expects revenue to be in the range of approximately $113 million to $118 million",
+     "pattern": "Planet expects revenue to be in the range of approximately \\$(\\d+) million to \\$(\\d+) million",
+     "flags": 0,
+     "source_url": "https://www.sec.gov/Archives/edgar/data/1836833/000119312526493171/pl-ex99_1.htm",
+     "source_sha256": "1bfbf9c444349a07139a4ab761c1b557b6cf2b43bad790edcab55f25d76e57e4",
+     "extractor": "regex-v1:PL:revenue_guidance",
+     "low": 113.0,
+     "high": 118.0,
+     "verified": true
+    },
+    "revenue_prior_actual": {
+     "value": 116.1,
+     "unit": "USD_millions",
+     "snippet": "quarter revenue increased 58% year-over-year to a record $116.1 million",
+     "pattern": "quarter revenue (?:increased|grew) \\d+% year-over-year to a record \\$(\\d+(?:\\.\\d+)?) million",
+     "flags": 2,
+     "source_url": "https://www.sec.gov/Archives/edgar/data/1836833/000119312526381874/pl-ex99_1.htm",
+     "source_sha256": "8f298d022eb27181716fe2daa8f5fbb9fc7714cec488f99a255d115aa49e64d9",
+     "extractor": "regex-v1:PL:revenue_actual",
+     "verified": true
+    },
+    "eps_diluted": null,
+    "gross_margin": null
+   },
+   "commentary": {
+    "text": "Planet delivered an outstanding third quarter across the board, with revenue of $107 million, representing 32% year-over-year growth, and strong gross margins, reflecting the scalability of our differentiated business model. Excitingly, our momentum continued into November, when we signed the largest deal in Planet's history, a \u20ac450 million contract expansion with a European Defense & Intelligence customer, further building on our recent wins in the satellite services market,",
+    "speaker": "Will Marshall, Planet's Co-Founder, Chief Executive Officer and Chairperson",
+    "snippet": "\"Planet delivered an outstanding third quarter across the board, with revenue of $107 million, representing 32% year-over-year growth, and strong gross margins, reflecting the scalability of our differentiated business model. Excitingly, our momentum continued into November, when we signed the largest deal in Planet's history, a \u20ac450 million contract expansion with a European Defense & Intelligence customer, further building on our recent wins in the satellite services market,\" said Will Marshall, Planet's Co-Founder, Chief Executive Officer and Chairperson",
+    "source_url": "https://www.sec.gov/Archives/edgar/data/1836833/000119312526493171/pl-ex99_1.htm",
+    "source_sha256": "1bfbf9c444349a07139a4ab761c1b557b6cf2b43bad790edcab55f25d76e57e4"
+   },
+   "surprise": null,
+   "validation": {
+    "checks": [
+     {
+      "field": "revenue_actual",
+      "ok": false,
+      "detail": "not found in source"
+     },
+     {
+      "field": "revenue_guidance_prior",
+      "ok": true,
+      "detail": "ok"
+     },
+     {
+      "field": "revenue_guidance_next",
+      "ok": true,
+      "detail": "ok"
+     },
+     {
+      "field": "revenue_prior_actual",
+      "ok": true,
+      "detail": "ok"
+     },
+     {
+      "field": "eps_diluted",
+      "ok": false,
+      "detail": "not found in source"
+     },
+     {
+      "field": "gross_margin",
+      "ok": false,
+      "detail": "not found in source"
+     }
+    ],
+    "missing_required": [
+     "revenue_actual"
     ],
     "all_required_verified": false,
     "required_fields": [
@@ -95807,7 +96016,7 @@
      },
      "ai_interpretation": {
       "pass": false,
-      "detail": "interpretation unavailable: anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChtBC7jHScDA7nrhfmcQa\"}"
+      "detail": "interpretation unavailable: anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chtjcqg4p52nabjtL4Vcm\"}"
      }
     },
     "size": 0.0
@@ -95830,7 +96039,7 @@
    },
    "interpretation": {
     "status": "unavailable",
-    "detail": "anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChtBC7jHScDA7nrhfmcQa\"}"
+    "detail": "anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chtjcqg4p52nabjtL4Vcm\"}"
    },
    "residual": null,
    "naive": {
@@ -96106,7 +96315,7 @@
      },
      "ai_interpretation": {
       "pass": false,
-      "detail": "interpretation unavailable: anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChtBC86dA7gjLbLC5PGfe\"}"
+      "detail": "interpretation unavailable: anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chtjcr7sENBcjzfL1epsY\"}"
      }
     },
     "size": 0.0
@@ -96129,7 +96338,7 @@
    },
    "interpretation": {
     "status": "unavailable",
-    "detail": "anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChtBC86dA7gjLbLC5PGfe\"}"
+    "detail": "anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chtjcr7sENBcjzfL1epsY\"}"
    },
    "residual": null,
    "naive": {
@@ -96406,7 +96615,7 @@
      },
      "ai_interpretation": {
       "pass": false,
-      "detail": "interpretation unavailable: anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChtBC8RiUrtPEKHkSR9Mk\"}"
+      "detail": "interpretation unavailable: anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChtjcreMtTz3V17zYbwaK\"}"
      }
     },
     "size": 0.0
@@ -96429,7 +96638,7 @@
    },
    "interpretation": {
     "status": "unavailable",
-    "detail": "anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChtBC8RiUrtPEKHkSR9Mk\"}"
+    "detail": "anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChtjcreMtTz3V17zYbwaK\"}"
    },
    "residual": null,
    "naive": {
@@ -96722,7 +96931,7 @@
      },
      "ai_interpretation": {
       "pass": false,
-      "detail": "interpretation unavailable: anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChtBC8qGw35jy5MHvz5ta\"}"
+      "detail": "interpretation unavailable: anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chtjcs4uLEDaL86U63UFe\"}"
      }
     },
     "size": 0.0
@@ -96745,7 +96954,7 @@
    },
    "interpretation": {
     "status": "unavailable",
-    "detail": "anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChtBC8qGw35jy5MHvz5ta\"}"
+    "detail": "anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chtjcs4uLEDaL86U63UFe\"}"
    },
    "residual": null,
    "naive": {
@@ -97041,7 +97250,7 @@
      },
      "ai_interpretation": {
       "pass": false,
-      "detail": "interpretation unavailable: anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChtBC9Cqn3u6VJ24iAoFS\"}"
+      "detail": "interpretation unavailable: anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChtjcsTizjsxGevuCcNuU\"}"
      }
     },
     "size": 0.0
@@ -97064,7 +97273,7 @@
    },
    "interpretation": {
     "status": "unavailable",
-    "detail": "anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChtBC9Cqn3u6VJ24iAoFS\"}"
+    "detail": "anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChtjcsTizjsxGevuCcNuU\"}"
    },
    "residual": null,
    "naive": {
@@ -97364,7 +97573,7 @@
      },
      "ai_interpretation": {
       "pass": false,
-      "detail": "interpretation unavailable: anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChtBC9ctgw7LJHRYLonRA\"}"
+      "detail": "interpretation unavailable: anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChtjcstGPLU2Li8XVYRNB\"}"
      }
     },
     "size": 0.0
@@ -97387,7 +97596,7 @@
    },
    "interpretation": {
     "status": "unavailable",
-    "detail": "anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChtBC9ctgw7LJHRYLonRA\"}"
+    "detail": "anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChtjcstGPLU2Li8XVYRNB\"}"
    },
    "residual": null,
    "naive": {
@@ -97680,7 +97889,7 @@
      },
      "ai_interpretation": {
       "pass": false,
-      "detail": "interpretation unavailable: anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChtBCA5gMoUMpu4UM57mi\"}"
+      "detail": "interpretation unavailable: anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChtjctHqANhKWuzgV6Ca8\"}"
      }
     },
     "size": 0.0
@@ -97703,7 +97912,7 @@
    },
    "interpretation": {
     "status": "unavailable",
-    "detail": "anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChtBCA5gMoUMpu4UM57mi\"}"
+    "detail": "anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChtjctHqANhKWuzgV6Ca8\"}"
    },
    "residual": null,
    "naive": {
@@ -98000,7 +98209,7 @@
      },
      "ai_interpretation": {
       "pass": false,
-      "detail": "interpretation unavailable: anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChtBCAT1CmPaSff35i4rg\"}"
+      "detail": "interpretation unavailable: anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chtjcthdv9jxAD4YjuGMB\"}"
      }
     },
     "size": 0.0
@@ -98023,7 +98232,7 @@
    },
    "interpretation": {
     "status": "unavailable",
-    "detail": "anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChtBCAT1CmPaSff35i4rg\"}"
+    "detail": "anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chtjcthdv9jxAD4YjuGMB\"}"
    },
    "residual": null,
    "naive": {
@@ -98309,7 +98518,7 @@
      },
      "ai_interpretation": {
       "pass": false,
-      "detail": "interpretation unavailable: anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChtBCAmrcJ843G6eAwpmh\"}"
+      "detail": "interpretation unavailable: anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chtjcu8vuX1Gxt64Ftnoj\"}"
      }
     },
     "size": 0.0
@@ -98332,7 +98541,7 @@
    },
    "interpretation": {
     "status": "unavailable",
-    "detail": "anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChtBCAmrcJ843G6eAwpmh\"}"
+    "detail": "anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chtjcu8vuX1Gxt64Ftnoj\"}"
    },
    "residual": null,
    "naive": {
@@ -98619,7 +98828,7 @@
      },
      "ai_interpretation": {
       "pass": false,
-      "detail": "interpretation unavailable: anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChtBCBBAR1HzjDdvFKPaZ\"}"
+      "detail": "interpretation unavailable: anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chtjcuif6G89mJ7JqnGb4\"}"
      }
     },
     "size": 0.0
@@ -98642,7 +98851,7 @@
    },
    "interpretation": {
     "status": "unavailable",
-    "detail": "anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChtBCBBAR1HzjDdvFKPaZ\"}"
+    "detail": "anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chtjcuif6G89mJ7JqnGb4\"}"
    },
    "residual": null,
    "naive": {
@@ -98937,7 +99146,7 @@
      },
      "ai_interpretation": {
       "pass": false,
-      "detail": "interpretation unavailable: anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChtBCBcTgbDMJEoqvC7DA\"}"
+      "detail": "interpretation unavailable: anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chtjcv9CLNt7aLkqjAuzA\"}"
      }
     },
     "size": 0.0
@@ -98960,7 +99169,7 @@
    },
    "interpretation": {
     "status": "unavailable",
-    "detail": "anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChtBCBcTgbDMJEoqvC7DA\"}"
+    "detail": "anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chtjcv9CLNt7aLkqjAuzA\"}"
    },
    "residual": null,
    "naive": {
@@ -99241,7 +99450,7 @@
      },
      "ai_interpretation": {
       "pass": false,
-      "detail": "interpretation unavailable: anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChtBCBxYMipKLUCbrB13r\"}"
+      "detail": "interpretation unavailable: anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChtjcvYGbb6Y5qii6bY3Z\"}"
      }
     },
     "size": 0.0
@@ -99264,7 +99473,7 @@
    },
    "interpretation": {
     "status": "unavailable",
-    "detail": "anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChtBCBxYMipKLUCbrB13r\"}"
+    "detail": "anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChtjcvYGbb6Y5qii6bY3Z\"}"
    },
    "residual": null,
    "naive": {
@@ -99556,7 +99765,7 @@
      },
      "ai_interpretation": {
       "pass": false,
-      "detail": "interpretation unavailable: anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChtBCCQpcewrZMxzEhA6C\"}"
+      "detail": "interpretation unavailable: anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChtjcvyobcrMPtr5WNUiT\"}"
      }
     },
     "size": 0.0
@@ -99579,7 +99788,7 @@
    },
    "interpretation": {
     "status": "unavailable",
-    "detail": "anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChtBCCQpcewrZMxzEhA6C\"}"
+    "detail": "anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChtjcvyobcrMPtr5WNUiT\"}"
    },
    "residual": null,
    "naive": {
@@ -100138,7 +100347,7 @@
      },
      "ai_interpretation": {
       "pass": false,
-      "detail": "interpretation unavailable: anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChtBCCp8xD47MhR9hAbda\"}"
+      "detail": "interpretation unavailable: anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChtjcwQc8oJc9LWteKfPn\"}"
      }
     },
     "size": 0.0
@@ -100161,7 +100370,7 @@
    },
    "interpretation": {
     "status": "unavailable",
-    "detail": "anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChtBCCp8xD47MhR9hAbda\"}"
+    "detail": "anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChtjcwQc8oJc9LWteKfPn\"}"
    },
    "residual": null,
    "naive": {
@@ -100459,7 +100668,7 @@
      },
      "ai_interpretation": {
       "pass": false,
-      "detail": "interpretation unavailable: anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChtBCDCTBfHZHbq7c6Vju\"}"
+      "detail": "interpretation unavailable: anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChtjcwpfGNUcNtBsfgkf9\"}"
      }
     },
     "size": 0.0
@@ -100482,7 +100691,7 @@
    },
    "interpretation": {
     "status": "unavailable",
-    "detail": "anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChtBCDCTBfHZHbq7c6Vju\"}"
+    "detail": "anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChtjcwpfGNUcNtBsfgkf9\"}"
    },
    "residual": null,
    "naive": {
@@ -100772,7 +100981,7 @@
      },
      "ai_interpretation": {
       "pass": false,
-      "detail": "interpretation unavailable: anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChtBCDd1QmyZUMTZc6LYn\"}"
+      "detail": "interpretation unavailable: anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChtjcxFT5XzHXQ6GrLamU\"}"
      }
     },
     "size": 0.0
@@ -100795,7 +101004,7 @@
    },
    "interpretation": {
     "status": "unavailable",
-    "detail": "anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChtBCDd1QmyZUMTZc6LYn\"}"
+    "detail": "anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChtjcxFT5XzHXQ6GrLamU\"}"
    },
    "residual": null,
    "naive": {
@@ -101090,7 +101299,7 @@
      },
      "ai_interpretation": {
       "pass": false,
-      "detail": "interpretation unavailable: anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChtBCDxaqxtQNhaNhbvW1\"}"
+      "detail": "interpretation unavailable: anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChtjcxdXSUDxXqcrCMeZK\"}"
      }
     },
     "size": 0.0
@@ -101113,7 +101322,7 @@
    },
    "interpretation": {
     "status": "unavailable",
-    "detail": "anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChtBCDxaqxtQNhaNhbvW1\"}"
+    "detail": "anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChtjcxdXSUDxXqcrCMeZK\"}"
    },
    "residual": null,
    "naive": {
@@ -101405,7 +101614,7 @@
      },
      "ai_interpretation": {
       "pass": false,
-      "detail": "interpretation unavailable: anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChtBCEHSBBQaCP4SYgi51\"}"
+      "detail": "interpretation unavailable: anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chtjcy3aCnRn44yCTbEMu\"}"
      }
     },
     "size": 0.0
@@ -101428,7 +101637,7 @@
    },
    "interpretation": {
     "status": "unavailable",
-    "detail": "anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChtBCEHSBBQaCP4SYgi51\"}"
+    "detail": "anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chtjcy3aCnRn44yCTbEMu\"}"
    },
    "residual": null,
    "naive": {
@@ -102552,7 +102761,7 @@
      },
      "ai_interpretation": {
       "pass": false,
-      "detail": "interpretation unavailable: anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChtBCEfWDzTPogMSeWNyy\"}"
+      "detail": "interpretation unavailable: anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChtjcyRuCebBcCHsA8tbQ\"}"
      }
     },
     "size": 0.0
@@ -102575,7 +102784,7 @@
    },
    "interpretation": {
     "status": "unavailable",
-    "detail": "anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChtBCEfWDzTPogMSeWNyy\"}"
+    "detail": "anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChtjcyRuCebBcCHsA8tbQ\"}"
    },
    "residual": null,
    "naive": {
@@ -102875,7 +103084,7 @@
      },
      "ai_interpretation": {
       "pass": false,
-      "detail": "interpretation unavailable: anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChtBCF2bEKfvqHqS8iJRz\"}"
+      "detail": "interpretation unavailable: anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChtjcyqT3GfHAoJgDnf4a\"}"
      }
     },
     "size": 0.0
@@ -102898,7 +103107,7 @@
    },
    "interpretation": {
     "status": "unavailable",
-    "detail": "anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChtBCF2bEKfvqHqS8iJRz\"}"
+    "detail": "anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChtjcyqT3GfHAoJgDnf4a\"}"
    },
    "residual": null,
    "naive": {
@@ -103189,7 +103398,7 @@
      },
      "ai_interpretation": {
       "pass": false,
-      "detail": "interpretation unavailable: anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChtBCFSPr22FnyqvdRJL2\"}"
+      "detail": "interpretation unavailable: anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChtjczE2Jt9MTvJuP5pvu\"}"
      }
     },
     "size": 0.0
@@ -103212,7 +103421,7 @@
    },
    "interpretation": {
     "status": "unavailable",
-    "detail": "anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChtBCFSPr22FnyqvdRJL2\"}"
+    "detail": "anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChtjczE2Jt9MTvJuP5pvu\"}"
    },
    "residual": null,
    "naive": {
@@ -103508,7 +103717,7 @@
      },
      "ai_interpretation": {
       "pass": false,
-      "detail": "interpretation unavailable: anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChtBCFpxRX6BuMq92bXV9\"}"
+      "detail": "interpretation unavailable: anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChtjczdaqTgk8tDoLfHsS\"}"
      }
     },
     "size": 0.0
@@ -103531,7 +103740,7 @@
    },
    "interpretation": {
     "status": "unavailable",
-    "detail": "anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChtBCFpxRX6BuMq92bXV9\"}"
+    "detail": "anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChtjczdaqTgk8tDoLfHsS\"}"
    },
    "residual": null,
    "naive": {
@@ -103826,7 +104035,7 @@
      },
      "ai_interpretation": {
       "pass": false,
-      "detail": "interpretation unavailable: anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChtBCGB34ktwn11WPyf9D\"}"
+      "detail": "interpretation unavailable: anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chtjd11eZ9veNHPT4TdJP\"}"
      }
     },
     "size": 0.0
@@ -103849,7 +104058,7 @@
    },
    "interpretation": {
     "status": "unavailable",
-    "detail": "anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChtBCGB34ktwn11WPyf9D\"}"
+    "detail": "anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chtjd11eZ9veNHPT4TdJP\"}"
    },
    "residual": null,
    "naive": {
@@ -104437,7 +104646,7 @@
      },
      "ai_interpretation": {
       "pass": false,
-      "detail": "interpretation unavailable: anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChtBCGZrZEBRRzeF2rR6A\"}"
+      "detail": "interpretation unavailable: anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chtjd1QDB4Ua8yWUpKwi8\"}"
      }
     },
     "size": 0.0
@@ -104460,7 +104669,7 @@
    },
    "interpretation": {
     "status": "unavailable",
-    "detail": "anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChtBCGZrZEBRRzeF2rR6A\"}"
+    "detail": "anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chtjd1QDB4Ua8yWUpKwi8\"}"
    },
    "residual": null,
    "naive": {
@@ -104760,7 +104969,7 @@
      },
      "ai_interpretation": {
       "pass": false,
-      "detail": "interpretation unavailable: anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChtBCGwRqiLqw5JZWGVe6\"}"
+      "detail": "interpretation unavailable: anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chtjd1mnjaFBumBTziFL4\"}"
      }
     },
     "size": 0.0
@@ -104783,7 +104992,7 @@
    },
    "interpretation": {
     "status": "unavailable",
-    "detail": "anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChtBCGwRqiLqw5JZWGVe6\"}"
+    "detail": "anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chtjd1mnjaFBumBTziFL4\"}"
    },
    "residual": null,
    "naive": {
@@ -105089,7 +105298,7 @@
      },
      "ai_interpretation": {
       "pass": false,
-      "detail": "interpretation unavailable: anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChtBCHGGgvcuv8kCB9EDz\"}"
+      "detail": "interpretation unavailable: anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chtjd2BLyyNDtmvx8RRpz\"}"
      }
     },
     "size": 0.0
@@ -105112,7 +105321,7 @@
    },
    "interpretation": {
     "status": "unavailable",
-    "detail": "anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChtBCHGGgvcuv8kCB9EDz\"}"
+    "detail": "anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chtjd2BLyyNDtmvx8RRpz\"}"
    },
    "residual": null,
    "naive": {
@@ -105413,7 +105622,7 @@
      },
      "ai_interpretation": {
       "pass": false,
-      "detail": "interpretation unavailable: anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChtBCHiZBYuEeWuDbQHS3\"}"
+      "detail": "interpretation unavailable: anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chtjd2ZAgNxudnKTPBDzD\"}"
      }
     },
     "size": 0.0
@@ -105436,7 +105645,7 @@
    },
    "interpretation": {
     "status": "unavailable",
-    "detail": "anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChtBCHiZBYuEeWuDbQHS3\"}"
+    "detail": "anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chtjd2ZAgNxudnKTPBDzD\"}"
    },
    "residual": null,
    "naive": {
@@ -105738,7 +105947,7 @@
      },
      "ai_interpretation": {
       "pass": false,
-      "detail": "interpretation unavailable: anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChtBCJA75oobiSeHgy6tQ\"}"
+      "detail": "interpretation unavailable: anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chtjd2wyiJ93VY133vmyq\"}"
      }
     },
     "size": 0.0
@@ -105761,7 +105970,7 @@
    },
    "interpretation": {
     "status": "unavailable",
-    "detail": "anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChtBCJA75oobiSeHgy6tQ\"}"
+    "detail": "anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chtjd2wyiJ93VY133vmyq\"}"
    },
    "residual": null,
    "naive": {
@@ -106064,7 +106273,7 @@
      },
      "ai_interpretation": {
       "pass": false,
-      "detail": "interpretation unavailable: anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChtBCJeNWSF5cDzQ3zfiB\"}"
+      "detail": "interpretation unavailable: anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chtjd3KJsqyFFEFxiPr5F\"}"
      }
     },
     "size": 0.0
@@ -106087,7 +106296,7 @@
    },
    "interpretation": {
     "status": "unavailable",
-    "detail": "anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChtBCJeNWSF5cDzQ3zfiB\"}"
+    "detail": "anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chtjd3KJsqyFFEFxiPr5F\"}"
    },
    "residual": null,
    "naive": {
@@ -106671,7 +106880,7 @@
      },
      "ai_interpretation": {
       "pass": false,
-      "detail": "interpretation unavailable: anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChtBCK1SmqMuydoxFnBt4\"}"
+      "detail": "interpretation unavailable: anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chtjd3tXqWG6qiHxD4dGC\"}"
      }
     },
     "size": 0.0
@@ -106694,7 +106903,7 @@
    },
    "interpretation": {
     "status": "unavailable",
-    "detail": "anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChtBCK1SmqMuydoxFnBt4\"}"
+    "detail": "anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chtjd3tXqWG6qiHxD4dGC\"}"
    },
    "residual": null,
    "naive": {
@@ -106991,7 +107200,7 @@
      },
      "ai_interpretation": {
       "pass": false,
-      "detail": "interpretation unavailable: anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChtBCKQX1wQwk5QKbRSLr\"}"
+      "detail": "interpretation unavailable: anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chtjd4L5hfGrS9Sh4P3eU\"}"
      }
     },
     "size": 0.0
@@ -107014,7 +107223,7 @@
    },
    "interpretation": {
     "status": "unavailable",
-    "detail": "anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChtBCKQX1wQwk5QKbRSLr\"}"
+    "detail": "anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chtjd4L5hfGrS9Sh4P3eU\"}"
    },
    "residual": null,
    "naive": {
@@ -107598,7 +107807,7 @@
      },
      "ai_interpretation": {
       "pass": false,
-      "detail": "interpretation unavailable: anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChtBCKn64iSVwWjU66v3Y\"}"
+      "detail": "interpretation unavailable: anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chtjd4huBKtfUR3f2JZbC\"}"
      }
     },
     "size": 0.0
@@ -107621,7 +107830,7 @@
    },
    "interpretation": {
     "status": "unavailable",
-    "detail": "anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChtBCKn64iSVwWjU66v3Y\"}"
+    "detail": "anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chtjd4huBKtfUR3f2JZbC\"}"
    },
    "residual": null,
    "naive": {
@@ -107922,7 +108131,7 @@
      },
      "ai_interpretation": {
       "pass": false,
-      "detail": "interpretation unavailable: anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChtBCLBPj1qxE61qgGxxg\"}"
+      "detail": "interpretation unavailable: anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chtjd56TnkVEBeEgVUnH7\"}"
      }
     },
     "size": 0.0
@@ -107945,7 +108154,7 @@
    },
    "interpretation": {
     "status": "unavailable",
-    "detail": "anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChtBCLBPj1qxE61qgGxxg\"}"
+    "detail": "anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chtjd56TnkVEBeEgVUnH7\"}"
    },
    "residual": null,
    "naive": {
@@ -108252,7 +108461,7 @@
      },
      "ai_interpretation": {
       "pass": false,
-      "detail": "interpretation unavailable: anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChtBCLbCwyvtPMjA5WG8n\"}"
+      "detail": "interpretation unavailable: anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chtjd5XWkqpqrqk7puJhp\"}"
      }
     },
     "size": 0.0
@@ -108275,7 +108484,7 @@
    },
    "interpretation": {
     "status": "unavailable",
-    "detail": "anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011ChtBCLbCwyvtPMjA5WG8n\"}"
+    "detail": "anthropic HTTP 401: {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chtjd5XWkqpqrqk7puJhp\"}"
    },
    "residual": null,
    "naive": {
@@ -108824,6 +109033,121 @@
      "event_data": {
       "pass": false,
       "detail": "missing/unverified: revenue_guidance_next"
+     },
+     "market_data": {
+      "pass": false,
+      "detail": "no market snapshot"
+     }
+    }
+   }
+  },
+  {
+   "event_id": "PL-2026-12-10",
+   "_release_ms": 1796936717000,
+   "params": {
+    "mode": 1,
+    "k": 5.0,
+    "source": "walk-forward",
+    "n_train": 38,
+    "train_pnl": -37.392561633738254,
+    "train_events": [
+     "NVDA-2025-11-19",
+     "META-2026-01-28",
+     "PLTR-2026-02-02",
+     "AMZN-2026-02-05",
+     "MRVL-2026-03-05",
+     "MU-2026-03-18",
+     "INTC-2026-04-23",
+     "META-2026-04-29",
+     "PLTR-2026-05-04",
+     "AMD-2026-05-05",
+     "AVGO-2026-06-03",
+     "INTC-2026-07-23",
+     "KLAC-2026-07-28",
+     "QCOM-2026-07-29",
+     "META-2026-07-29",
+     "LRCX-2026-07-29",
+     "AMZN-2026-07-30",
+     "PLTR-2026-08-03",
+     "AMD-2026-08-04",
+     "SMCI-2026-08-11",
+     "AMAT-2026-08-13",
+     "CRWD-2026-08-26",
+     "NVDA-2026-08-26",
+     "MRVL-2026-08-27",
+     "DELL-2026-09-01",
+     "CRDO-2026-09-02",
+     "META-2026-10-21",
+     "LRCX-2026-10-21",
+     "VRT-2026-10-28",
+     "AMZN-2026-10-29",
+     "INTC-2026-10-29",
+     "SNDK-2026-10-29",
+     "LITE-2026-11-02",
+     "PLTR-2026-11-02",
+     "OUST-2026-11-03",
+     "QCOM-2026-11-04",
+     "COHR-2026-11-04",
+     "APP-2026-11-04"
+    ]
+   },
+   "decision": {
+    "decision": "NO_TRADE",
+    "reasons": [
+     "event_data",
+     "market_data"
+    ],
+    "gates": {
+     "event_data": {
+      "pass": false,
+      "detail": "missing/unverified: revenue_actual"
+     },
+     "market_data": {
+      "pass": false,
+      "detail": "no market snapshot"
+     },
+     "ai_interpretation": {
+      "pass": true,
+      "detail": "AI gate disabled for this run"
+     }
+    },
+    "size": 0.0
+   },
+   "variant": {
+    "variant": "agreement",
+    "source": "walk-forward",
+    "n_train": 31,
+    "scores": {
+     "residual": -37.39,
+     "headline": -280.72,
+     "agreement": 237.66,
+     "consensus": 47.99
+    },
+    "eligible_variants": [
+     "residual",
+     "headline",
+     "agreement"
+    ]
+   },
+   "interpretation": null,
+   "residual": null,
+   "naive": null,
+   "unhedged": null,
+   "v2_decision": {
+    "decision": "NO_TRADE",
+    "reasons": [
+     "analysis incomplete"
+    ],
+    "direction": 0,
+    "size": 0.0
+   },
+   "v2_unhedged": null,
+   "analysis": {
+    "event_id": "PL-2026-12-10",
+    "gates": {
+     "event_data": {
+      "pass": false,
+      "detail": "missing/unverified: revenue_actual"
      },
      "market_data": {
       "pass": false,
@@ -111223,7 +111547,7 @@
     "total_net_pnl": 241.0,
     "trades": 10,
     "excluded_funding_unavailable": 10,
-    "no_trades": 211,
+    "no_trades": 212,
     "hit_rate": 0.5,
     "avg_pnl_per_trade": 24.1,
     "pnl_std_per_trade": 129.71,
@@ -111461,6 +111785,7 @@
      241.0,
      241.0,
      241.0,
+     241.0,
      241.0
     ]
    },
@@ -111494,7 +111819,7 @@
     "total_net_pnl": 810.14,
     "trades": 10,
     "excluded_funding_unavailable": 10,
-    "no_trades": 211,
+    "no_trades": 212,
     "hit_rate": 0.6,
     "avg_pnl_per_trade": 81.01,
     "pnl_std_per_trade": 171.41,
@@ -111713,6 +112038,7 @@
      901.15,
      901.15,
      828.29,
+     810.14,
      810.14,
      810.14,
      810.14,
@@ -111765,7 +112091,7 @@
     "total_net_pnl": 810.14,
     "trades": 10,
     "excluded_funding_unavailable": 10,
-    "no_trades": 211,
+    "no_trades": 212,
     "hit_rate": 0.6,
     "avg_pnl_per_trade": 81.01,
     "pnl_std_per_trade": 171.41,
@@ -112003,6 +112329,7 @@
      810.14,
      810.14,
      810.14,
+     810.14,
      810.14
     ]
    },
@@ -112036,7 +112363,7 @@
     "total_net_pnl": -2107.41,
     "trades": 81,
     "excluded_funding_unavailable": 28,
-    "no_trades": 122,
+    "no_trades": 123,
     "hit_rate": 0.284,
     "avg_pnl_per_trade": -26.02,
     "pnl_std_per_trade": 122.78,
@@ -112274,6 +112601,7 @@
      -2107.41,
      -2107.41,
      -2107.41,
+     -2107.41,
      -2107.41
     ]
    },
@@ -112307,7 +112635,7 @@
     "total_net_pnl": 558.07,
     "trades": 14,
     "excluded_funding_unavailable": 12,
-    "no_trades": 205,
+    "no_trades": 206,
     "hit_rate": 0.429,
     "avg_pnl_per_trade": 39.86,
     "pnl_std_per_trade": 160.21,
@@ -112545,6 +112873,7 @@
      558.07,
      558.07,
      558.07,
+     558.07,
      558.07
     ]
    },
@@ -112578,7 +112907,7 @@
     "total_net_pnl": -5.95,
     "trades": 23,
     "excluded_funding_unavailable": 10,
-    "no_trades": 198,
+    "no_trades": 199,
     "hit_rate": 0.391,
     "avg_pnl_per_trade": -0.26,
     "pnl_std_per_trade": 108.28,
@@ -112816,6 +113145,7 @@
      -5.95,
      -5.95,
      -5.95,
+     -5.95,
      -5.95
     ]
    },
@@ -112849,7 +113179,7 @@
     "total_net_pnl": -63.31,
     "trades": 23,
     "excluded_funding_unavailable": 10,
-    "no_trades": 198,
+    "no_trades": 199,
     "hit_rate": 0.391,
     "avg_pnl_per_trade": -2.75,
     "pnl_std_per_trade": 106.6,
@@ -113087,6 +113417,7 @@
      -63.31,
      -63.31,
      -63.31,
+     -63.31,
      -63.31
     ]
    },
@@ -113120,7 +113451,7 @@
     "total_net_pnl": 241.0,
     "trades": 10,
     "excluded_funding_unavailable": 6,
-    "no_trades": 215,
+    "no_trades": 216,
     "hit_rate": 0.5,
     "avg_pnl_per_trade": 24.1,
     "pnl_std_per_trade": 129.71,
@@ -113358,6 +113689,7 @@
      241.0,
      241.0,
      241.0,
+     241.0,
      241.0
     ]
    },
@@ -113391,7 +113723,7 @@
     "total_net_pnl": 160.05,
     "trades": 9,
     "excluded_funding_unavailable": 7,
-    "no_trades": 215,
+    "no_trades": 216,
     "hit_rate": 0.667,
     "avg_pnl_per_trade": 17.78,
     "pnl_std_per_trade": 66.51,
@@ -113629,6 +113961,7 @@
      160.05,
      160.05,
      160.05,
+     160.05,
      160.05
     ]
    },
@@ -113652,7 +113985,7 @@
     "total_net_pnl": 0.0,
     "trades": 0,
     "excluded_funding_unavailable": 0,
-    "no_trades": 231,
+    "no_trades": 232,
     "hit_rate": null,
     "avg_pnl_per_trade": null,
     "pnl_std_per_trade": null,
@@ -113660,6 +113993,7 @@
     "avg_holding_hours": null,
     "return_on_start_balance_pct": 0.0,
     "equity_curve": [
+     0.0,
      0.0,
      0.0,
      0.0,
@@ -114125,7 +114459,8 @@
    "CRM-2026-12-02": "NO_TRADE",
    "ADBE-2026-12-09": "NO_TRADE",
    "AVGO-2026-12-09": "NO_TRADE",
-   "CIEN-2026-12-10": "NO_TRADE"
+   "CIEN-2026-12-10": "NO_TRADE",
+   "PL-2026-12-10": "NO_TRADE"
   }
  }
 }
